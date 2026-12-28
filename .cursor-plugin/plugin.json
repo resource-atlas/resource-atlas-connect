@@ -1,0 +1,19 @@
+{
+  "name": "resource-atlas",
+  "version": "1.0.0",
+  "description": "Find the right data source, API or register, and learn how to get in, what the licence says and what to watch out for.",
+  "author": {
+    "name": "Resource Atlas",
+    "email": "contact@resource-atlas.org"
+  },
+  "homepage": "https://resource-atlas.org",
+  "license": "MIT",
+  "keywords": [
+    "data",
+    "api",
+    "open-data",
+    "research",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}

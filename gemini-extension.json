@@ -1,0 +1,11 @@
+{
+  "name": "resource-atlas",
+  "version": "1.0.0",
+  "description": "Find the right data source, API or register, and learn how to get in, what the licence says and what to watch out for.",
+  "mcpServers": {
+    "resource-atlas": {
+      "httpUrl": "https://resource-atlas.org/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
