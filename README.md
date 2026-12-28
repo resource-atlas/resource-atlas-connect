@@ -13,7 +13,7 @@ This repository only holds the settings that connect your AI to the Atlas. The A
 |---|---|
 | Claude Code | `claude mcp add --transport http --scope user resource-atlas https://resource-atlas.org/mcp` |
 | Codex | `codex mcp add resource-atlas --url https://resource-atlas.org/mcp` |
-| Gemini CLI | `gemini extensions install <address of this repository>` |
+| Gemini CLI | `gemini extensions install https://github.com/resource-atlas/resource-atlas-connect` |
 | Cursor | copy the entry from [mcp.json](mcp.json) into `.cursor/mcp.json` in your home folder |
 | Claude on the web, others | see the [guide](https://resource-atlas.org/guide) |
 

@@ -7,6 +7,7 @@
     "email": "contact@resource-atlas.org"
   },
   "homepage": "https://resource-atlas.org",
+  "repository": "https://github.com/resource-atlas/resource-atlas-connect",
   "license": "MIT",
   "keywords": [
     "data",
